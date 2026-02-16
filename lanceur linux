@@ -1,0 +1,17 @@
+étape 1 bash
+nano ~/Desktop/audiobook.desktop
+
+étape 2 copie/colle dans nano ctrl+o enter et crtl+x
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Audiobook Generator
+Comment=Build et démarre le générateur
+Exec=bash -c 'cd "chemin de app audiobook-generator" && /chemin de bun/.bun/bin/bun run build && /chemin de bun/.bun/bin/bun run start; echo "Appuyez sur Entrée pour fermer..."; read'
+Icon=audio-x-generic
+Terminal=true
+StartupNotify=true
+
+étape 3 bash
+
+chmod +x ~/Desktop/audiobook.desktop
